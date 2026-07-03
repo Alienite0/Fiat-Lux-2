@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = confucian_bureaucracy
+primary_culture = yuenan
+add_accepted_culture = cantonese
+religion = mahayana
+technology_group = chinese
+capital = 667	# Hanoi
+religious_school = fl_mazu_worship
+
+1438.1.1 = {
+	monarch = {
+		name = "Nguyen Long" #Lê Thai Tong
+		dynasty = "Lê"
+		adm = 0
+		dip = 0
+		mil = 2
+	}
+}

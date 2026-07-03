@@ -1,0 +1,22 @@
+#4360 - Mikawa
+
+owner = IMG
+controller = IMG
+add_core = IMG
+add_core = TKG
+culture = chubu
+religion = shinbutsu_shugo
+capital = "Okazaki"
+trade_goods = rice_good
+hre = no
+base_tax = 2
+base_manpower = 3
+base_production = 2
+is_city = yes
+
+discovered_by = chinese
+discovered_by = MCH
+discovered_by = KHA
+discovered_by = OIR
+discovered_by = QNG
+discovered_by = ANU

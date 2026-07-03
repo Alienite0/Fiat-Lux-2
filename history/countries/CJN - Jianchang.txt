@@ -1,0 +1,16 @@
+government = tribal
+add_government_reform = tribal_kingdom
+primary_culture = yi
+religion = bimoism
+technology_group = chinese
+capital = 2748	# Jianchang
+
+1444.11.11 = {
+	monarch = {
+		name = "Tribal Council"
+		adm = 3
+		dip = 3
+		mil = 3
+		regent = yes
+	}
+}

@@ -1,0 +1,26 @@
+#589 - Chiang Mai
+
+owner = UMS
+controller = UMS
+culture = karen
+religion = buddhism
+capital = "Chiang Mai"
+trade_goods = ivory 
+hre = no
+base_tax = 7
+base_production = 5
+base_manpower = 5
+is_city = yes
+add_core = UMS
+
+add_permanent_province_modifier = {
+	name = emerald_buddha
+	duration = -1
+}
+
+discovered_by = chinese
+discovered_by = indian
+
+
+fort_15th = yes
+

@@ -1,0 +1,17 @@
+owner = SVP
+controller = SVP
+culture = kuy
+religion = hinduism
+capital = "Xekong"
+trade_goods = ivory
+hre = no
+base_tax = 2 
+base_production = 2
+base_manpower = 1
+is_city = yes
+add_core = SVP
+
+
+
+discovered_by = chinese
+discovered_by = indian

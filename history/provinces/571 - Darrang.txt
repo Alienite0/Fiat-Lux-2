@@ -1,0 +1,18 @@
+#571 - Darrang
+
+owner = KMR
+controller = KMR
+add_core = KMR
+culture = assamese
+religion = shaktism
+capital = "Koliabar"
+trade_goods = silk
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 3
+is_city = yes
+
+discovered_by = indian
+discovered_by = chinese
+discovered_by = nomad_group

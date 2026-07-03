@@ -1,0 +1,24 @@
+
+culture = new_thai
+religion = satsana_phi
+capital = "Son Nam"
+owner = MNF
+controller = MNF
+add_core = MNF
+add_core = CGS
+trade_goods = rice_good
+hre = no
+base_tax = 4 
+base_production = 3
+base_manpower = 3
+is_city = yes
+
+
+
+
+discovered_by = chinese
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+
+

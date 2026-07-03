@@ -1,0 +1,18 @@
+#2385 - Nongbua Lamphu
+
+owner = SVP
+controller = SVP
+culture = lawa
+religion = buddhism
+capital = "Nongbua Lamphu"
+trade_goods = rice_good
+hre = no
+base_tax = 2 
+base_production = 2
+base_manpower = 2
+is_city = yes
+add_core = SVP
+
+
+discovered_by = chinese
+discovered_by = indian

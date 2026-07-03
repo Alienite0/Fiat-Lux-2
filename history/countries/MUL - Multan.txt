@@ -1,0 +1,33 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = panjabi
+religion = mahayana
+technology_group = indian
+capital = 506	# Multan
+fixed_capital = 506 # Cannot move capital away from this province & no power cost to move to it
+
+#Bahram Khan Bahmani
+
+1437.1.1 = {
+	monarch = {
+		name = "Aydin"
+		dynasty = "Bahmanid"
+		culture = afghani
+		religion = mahayana
+		ADM = 0
+		DIP = 0
+		MIL = 3
+	}
+}
+
+1437.1.1 = {
+	heir = {
+		name = "Darius"
+		dynasty = "Bahmanid"
+		culture = afghani
+		religion = mahayana
+		ADM = 2
+		DIP = 0
+		MIL = 1
+	}
+}

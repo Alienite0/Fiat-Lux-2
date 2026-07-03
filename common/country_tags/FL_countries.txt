@@ -1,0 +1,188 @@
+#Gaule
+ARE = "countries/Arles.txt"
+REI = "countries/Reims.txt"
+PRI = "countries/Paris.txt"
+FNC = "countries/FrancheComte.txt"
+ANE = "countries/Anjou.txt"
+SAI = "countries/Saintonge.txt"
+VIV = "countries/Vivarais.txt"
+LIM = "countries/Limousin.txt"
+ANG = "countries/Angoumois.txt"
+LAM = "countries/LaMarche.txt"
+POI = "countries/Poitou.txt"
+BRD = "countries/Bordeaux.txt"
+CLS = "countries/Calais.txt"
+LAB = "countries/Labourd.txt"
+BOI = "countries/Blois.txt"
+MET = "countries/Metz.txt"
+AQI = "countries/Aquitania.txt"
+VLO = "countries/Valois.txt"
+ARO = "countries/Artois.txt"
+
+#Italia
+SIQ = "countries/Siqilia.txt"
+BVT = "countries/Benevento.txt"
+BRC = "countries/Brescia.txt"
+ITL = "countries/Iitalia.txt"
+NAR = "countries/Novara.txt"
+CMO = "countries/Como.txt"
+ABO = "countries/Arborea.txt"
+CAG = "countries/Cagliari.txt"
+GLL = "countries/Gallura.txt"
+SVO = "countries/Savona.txt"
+
+#Poland
+DOB = "countries/Dobrzyn.txt"
+
+#Russia
+KUK = "countries/Kursk.txt"
+VLD = "countries/Vladimir.txt"
+
+#Anatolia
+CIC = "countries/Cilicia.txt"
+NIC = "countries/Nicaea.txt"
+
+#Levant
+ANO = "countries/Antioch.txt"
+
+#Iberia
+ZAR = "countries/Zaragoza.txt"
+SEV = "countries/Sevilla.txt"
+LIS = "countries/Lisbon.txt"
+IBR = "countries/Iberia.txt"
+TOL = "countries/Toledo.txt"
+ADR = "countries/Andorra.txt"
+AGH = "countries/AlGharb.txt"
+DEN = "countries/Denia.txt"
+CNR = "countries/Canaria.txt"
+
+#Germanie
+AGR = "countries/Angria.txt"
+NEU = "countries/Neumark.txt"
+RAV = "countries/Ravensberg.txt"
+ALM = "countries/Altmark.txt"
+MKD = "countries/Markland.txt"
+WEI = "countries/Weimar.txt"
+ARS = "countries/Arnsberg.txt"
+CMM = "countries/Cammin.txt"
+
+#Lowlands
+BEL = "countries/Belgium.txt"
+
+#Baltics
+HND = "countries/Handlersberg.txt"
+
+#Steppe
+BLH = "countries/BlueHorde.txt"
+WHH = "countries/WhiteHorde.txt"
+ONG = "countries/OngudUlus.txt"
+JET = "countries/Jetisu.txt"
+MOG = "countries/Moghulistan.txt"
+SLY = "countries/Salyr.txt"
+BRL = "countries/Barlas.txt"
+SMR = "countries/Samarkand.txt"
+TRK = "countries/Turkestan.txt"
+
+#Iran
+KRT = "countries/Kartids.txt"
+LWL = "countries/LaterWesternLiao.txt"
+MIH = "countries/Mihranids.txt"
+ZBL = "countries/Zabulistan.txt"
+SHB = "countries/Shabankara.txt"
+LRE = "countries/Larestan.txt"
+IST = "countries/Istakhr.txt"
+JLY = "countries/Jalayrids.txt"
+SHH = "countries/Shahi.txt"
+KHL = "countries/Khalji.txt"
+KBL = "countries/Kabul.txt"
+
+#Mashriq
+MJR = "countries/Mujirids.txt"
+
+#Siberia
+OBD = "countries/Obdor.txt"
+SKH = "countries/Sakha.txt"
+
+#Balkans
+SII = "countries/Silistria.txt"
+VID = "countries/Vidin.txt"
+
+#Mongolia
+GOR = "countries/Gorlos.txt"
+TUM = "countries/Tumed.txt"
+ORO = "countries/Ordos.txt"
+
+#Manchuria(will rename i think)
+WRK = "countries/Warka.txt"
+KLI = "countries/Kili.txt"
+ULC = "countries/Ulch.txt"
+YIL = "countries/Yilan.txt"
+
+#Scythia
+ALN = "countries/Alania.txt"
+ABK = "countries/Abkhazia.txt"
+KTL = "countries/Kartli.txt"
+
+#North America Natives
+CLL = "countries/Cahuilla.txt"
+TAQ = "countries/Taaqtam.txt"
+TGV = "countries/Tongva.txt"
+
+#Maghreb
+AFR = "countries/Africa.txt"
+
+#Tibet
+AMD = "countries/Amdo.txt"
+
+#China
+CBZ = "countries/Bozhou.txt"
+NNY = "countries/Yuenan.txt"
+CHN = "countries/Hani.txt"
+CJN = "countries/Jianchang.txt"
+#CSX = "countries/Shuixi.txt"
+CKN = "countries/Kunming.txt"
+CZN = "countries/Nanzhao.txt"
+WLR = "countries/WhiteLotusRebellion.txt"
+
+#Japan
+NTT = "countries/Nitta.txt"
+
+
+#India
+DVA = "countries/Devagiri.txt"
+KNJ = "countries/Kannauj.txt"
+VSI = "countries/Varanasi.txt"
+LHO = "countries/Lahore.txt"
+DWA = "countries/Dvarasamudra.txt"
+BKR = "countries/Bikrampur.txt"
+KMR = "countries/Kamarupa.txt"
+
+#Indochina/nesia
+MGS = "countries/MuongSing.txt"
+MNF = "countries/MuongFa.txt"
+MNC = "countries/MuongChoi.txt"
+MNK = "countries/MuongKham.txt"
+MNH = "countries/MuongHang.txt"
+MSU = "countries/MuongSua.txt"
+MNV = "countries/MuongVax.txt"
+JPH = "countries/Jingphaw.txt"
+NIT = "countries/Ningthi.txt"
+DYT = "countries/Dhanyabati.txt"
+KTY = "countries/Kanthawaddy.txt"
+PNY = "countries/Pinya.txt"
+SAD = "countries/Sadhuim.txt"
+UMS = "countries/Umongsela.txt"
+SVP = "countries/Souvannaphum.txt"
+LWP = "countries/Lawapura.txt"
+PRP = "countries/Prippi.txt"
+AUD = "countries/Ayudhya.txt"
+KPC = "countries/Kampoch.txt"
+PHM = "countries/Phimai.txt"
+TKH = "countries/TbongKhmum.txt"
+KCR = "countries/KampongChreay.txt"
+FUN = "countries/Funan.txt"
+TBG = "countries/Tambralinga.txt"
+KTH = "countries/Kataha.txt"
+LGK = "countries/Langasuka.txt"
+GNE = "countries/GanggaNegara.txt"
+SBG = "countries/SriBogha.txt"

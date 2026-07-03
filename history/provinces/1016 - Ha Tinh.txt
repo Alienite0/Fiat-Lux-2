@@ -1,0 +1,22 @@
+#1016 - Ha Tinh
+
+owner = MNK
+controller = MNK
+culture = new_thai
+religion = satsana_phi
+capital = "Ha Tinh"
+trade_goods = fish
+hre = no
+base_tax = 5
+base_production = 3
+base_manpower = 3
+is_city = yes
+add_core = MNK
+
+
+
+
+discovered_by = chinese
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman

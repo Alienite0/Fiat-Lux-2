@@ -1,0 +1,17 @@
+owner = TKH
+controller = TKH
+culture = kuy
+religion = hinduism
+capital = "Preah Vihear"
+trade_goods = rice_good
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+add_core = TKH
+
+
+
+discovered_by = chinese
+discovered_by = indian

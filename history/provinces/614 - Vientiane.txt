@@ -1,0 +1,21 @@
+#614 - Vientiane
+
+owner = UMS
+controller = UMS
+culture = new_thai
+religion = buddhism
+capital = "Vientiane"
+trade_goods = rice_good
+hre = no
+base_tax = 5 
+base_production = 5
+base_manpower = 4
+fort_15th = yes
+is_city = yes
+add_core = UMS
+discovered_by = chinese
+discovered_by = indian
+extra_cost = 8
+center_of_trade = 1
+add_core = SVP
+add_core = MNH

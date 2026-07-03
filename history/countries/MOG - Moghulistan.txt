@@ -1,0 +1,29 @@
+
+technology_group = nomad_group
+primary_culture = uzbehk
+add_accepted_culture = uyghur
+religion = nestorian
+government = tribal
+add_government_reform = steppe_horde
+government_rank = 2
+capital = 4207 # Turpan
+
+change_estate_land_share = {
+	estate = estate_church
+	share = -12
+}
+change_estate_land_share = {
+	estate = estate_nobles
+	share = 12
+}
+set_estate_privilege = estate_burghers_patronage_of_the_arts
+
+1429.1.1 = {
+	monarch = {
+		name = "Esen Buqa"
+		dynasty = "Borjigin"
+		adm = 1
+		dip = 0
+		mil = 5
+	}
+}

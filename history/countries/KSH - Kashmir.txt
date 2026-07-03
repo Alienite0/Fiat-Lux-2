@@ -1,0 +1,37 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = kashmiri
+religion = mahayana
+technology_group = indian
+capital = 508	# Srinagar
+
+
+1420.6.1 = {
+	monarch = {
+		name = "Shahin"
+		dynasty = "Khizrid"
+		culture = afghani
+		religion = mahayana
+		ADM = 4
+		DIP = 4
+		MIL = 3
+	}
+	clear_scripted_personalities = yes
+	add_ruler_personality = scholar_personality
+	add_ruler_personality = just_personality
+	#add_ruler_personality = lawgiver_personality
+	#add_ruler_personality = tolerant_personality
+}
+
+1440.1.1 = {
+	heir = {
+		name = "Zarrar"
+		dynasty = "Khizrid"
+		birth_date = 1440.1.1
+		death_Date = 1472.4.13
+		claim = 95
+		ADM = 2
+		DIP = 2
+		MIL = 2
+	}
+}

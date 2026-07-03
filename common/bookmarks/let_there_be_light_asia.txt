@@ -1,0 +1,15 @@
+bookmark =
+{
+	name = "LET_THERE_BE_LIGHT_ASIA"
+	desc = "LET_THERE_BE_LIGHT_ASIA_DESC"
+	date = 1444.11.11
+	
+	center = 4211
+	default = yes
+	
+	country = MIN
+	country = HJO
+	country = WUU
+	country = MOG
+	
+}

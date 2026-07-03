@@ -1,0 +1,16 @@
+government = monarchy
+add_government_reform = iranian_shahdom
+primary_culture = afghani
+religion = mahayana
+technology_group = muslim
+capital = 451	# Kabul
+
+1444.11.11 = {
+	monarch = {
+		name = "Firoza"
+		dynasty = "Khalji"
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}

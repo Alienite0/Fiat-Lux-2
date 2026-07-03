@@ -1,0 +1,20 @@
+#602 - Chiang Rai
+
+owner = UMS
+controller = UMS
+culture = lua
+religion = buddhism
+capital = "Chiang Rai"
+trade_goods = rice_good 
+hre = no
+base_tax = 5
+base_production = 4
+base_manpower = 3
+is_city = yes
+add_core = UMS
+
+
+
+discovered_by = chinese
+discovered_by = indian
+

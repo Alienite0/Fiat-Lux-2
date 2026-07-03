@@ -1,0 +1,19 @@
+#615 - Luang Prabang
+
+owner = UMS
+controller = UMS
+culture = new_thai
+religion = buddhism
+capital = "Xieng Tong"
+trade_goods = chinaware
+hre = no
+base_tax = 4 
+base_production = 4
+base_manpower = 3
+is_city = yes
+add_core = UMS
+add_core = SVP
+add_core = MSU
+discovered_by = chinese
+discovered_by = indian
+

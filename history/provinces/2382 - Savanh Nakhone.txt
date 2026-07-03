@@ -1,0 +1,17 @@
+#2382 - Savanh Nakhone
+
+owner = SVP
+controller = SVP
+culture = kuy
+religion = animism
+capital = "Luang Namtha"
+trade_goods = copper
+hre = no
+base_tax = 3 
+base_production = 3
+base_manpower = 2
+is_city = yes
+add_core = SVP
+
+discovered_by = chinese
+discovered_by = indian

@@ -1,0 +1,20 @@
+#4473 - Chakla #Tripuran Plains Region
+
+owner = BKR
+controller = BKR
+add_core = BKR
+add_core = TPR
+culture = chin
+religion = shaktism
+capital = "Chakla"
+trade_goods = tropical_wood
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+add_core = BNG
+
+discovered_by = indian
+discovered_by = nomad_group
+discovered_by = chinese

@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = iqta
+technology_group = muslim
+religion = nestorian
+primary_culture = uzbehk
+
+capital = 1973	# Urgench
+fixed_capital = 1973 # Cannot move capital away from this province & no power cost to move to it
+
+# Khiva (Khwarizm)
+1511.1.1 = {
+	monarch = {
+		name = "Ilbars I"
+		dynasty ="Safid"
+		dip = 1
+		adm = 1
+		mil = 3
+	}
+}

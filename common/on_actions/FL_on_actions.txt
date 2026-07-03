@@ -1,0 +1,45 @@
+#When adding effects directly in on_actions always consider if it would be best to do so through a scripted effect. on_actions with a lot of script in them are harder to get an overview of.
+
+# country
+on_startup = {
+	events = {
+		flavor_boh.22
+		flavor_adu.1
+		flavor_ice.1
+		fl_flavor_byz.1
+		flavor_are.1
+		flavor_min.1
+	}
+}
+
+on_harmonized_manichaen_group = {
+	on_harmonized_effect = yes
+	on_harmonized_religion_estate_privileges_effect = yes
+	events = {
+		confucian_events.11
+	}
+}
+
+on_harmonized_confucianism = {
+	on_harmonized_effect = yes
+	on_harmonized_religion_estate_privileges_effect = yes
+	events = {
+		confucian_events.12
+	}
+}
+
+on_harmonized_north_america_native_group = {
+	on_harmonized_effect = yes
+	on_harmonized_religion_estate_privileges_effect = yes
+	events = {
+		confucian_events.14
+	}
+}
+
+on_harmonized_tibetic_pagan = {
+	on_harmonized_effect = yes
+	on_harmonized_religion_estate_privileges_effect = yes
+	events = {
+		confucian_events.15
+	}
+}

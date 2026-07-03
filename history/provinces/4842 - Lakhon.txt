@@ -1,0 +1,17 @@
+#4842 - Lakhon
+
+owner = UMS
+controller = UMS
+culture = lua
+religion = buddhism
+capital = "Lakhon"
+trade_goods = rice_good
+hre = no
+base_tax = 3 
+base_production = 3
+base_manpower = 2
+is_city = yes
+add_core = UMS
+discovered_by = chinese
+discovered_by = indian
+

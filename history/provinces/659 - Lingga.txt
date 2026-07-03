@@ -1,0 +1,26 @@
+#659 - Lingga
+
+owner = SBG
+controller = SBG
+culture = malayan
+religion = shiite
+capital = "Lingga"
+trade_goods = fish
+hre = no
+base_tax = 1 
+base_production = 1
+base_manpower = 1
+is_city = yes
+add_core = SBG
+
+
+
+discovered_by = chinese
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+
+1405.1.1 = { discovered_by = WUU }
+1509.1.1 = { discovered_by = POR }
+1521.1.1 = { discovered_by = SPA }
+

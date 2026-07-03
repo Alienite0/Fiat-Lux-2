@@ -1,0 +1,23 @@
+# No previous file for Adirondack
+
+owner = IRO
+controller = IRO
+add_core = IRO
+culture = iroquois
+religion = iroquois_religion
+capital = "Adirondack"
+trade_goods = unknown
+hre = no
+base_tax = 1 
+base_production = 1
+base_manpower = 1
+is_city = yes
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2
+# tribal_owner = MOH
+
+
+discovered_by = north_american
+
+1444.11.12 = { trade_goods = unknown }
